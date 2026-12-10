@@ -12,7 +12,7 @@ import {
 } from "@/lib/projects";
 import s from "./hub.module.css";
 
-// Internal hub: your private view of every project.
+// Internal hub: my private view of every project.
 // Everything here is sample content until it's wired up to Supabase, Vercel and GitHub.
 
 type TabId = "projects" | "work" | "team" | "learn";
@@ -138,8 +138,8 @@ export default function Hub() {
         {tab === "projects" && (
           <>
             <section className={s.hero}>
-              <h1>Your projects.</h1>
-              <p>Everything you&apos;re building, in one place.</p>
+              <h1>My projects.</h1>
+              <p>Everything I&apos;m building, in one place.</p>
             </section>
             <div className={s.projectGrid}>
               {projects.map((p) => (
@@ -189,7 +189,7 @@ export default function Hub() {
 
         {tab === "team" && (
           <section className={s.section}>
-            <h2>Your team.</h2>
+            <h2>My team.</h2>
             <p className={s.sectionSub}>AI workers, and what each one is on.</p>
             <div className={s.workerList}>
               {workers.map((w) => (
