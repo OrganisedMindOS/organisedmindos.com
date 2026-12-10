@@ -120,6 +120,6 @@ export const workers: { name: string; task: string; status: WorkerStatus; color:
 
 export const workerStatus: Record<WorkerStatus, { label: string; ink: string }> = {
   work: { label: "Working", ink: "#FFD60A" },
-  wait: { label: "Needs you", ink: "#FF6961" },
+  wait: { label: "Needs me", ink: "#FF6961" },
   done: { label: "Receipt in", ink: "#30D158" },
 };
